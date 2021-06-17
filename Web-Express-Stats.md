@@ -14,3 +14,17 @@
 | collection item | 60 | 
 | section page | 29 | 
 | issue | 22  | 
+
+ | Theme  | Number |
+ | --- | --- |
+ | cuspirit| 529 | 
+ | cumodern| 249 | 
+ | cuminimal| 129 | 
+ | cuivory| 82 | 
+ | cuswatch| 68 | 
+ | cushadow| 59 | 
+ | cusimple| 57 | 
+ | curise| 54 | 
+ | cutradition| 41 | 
+ | culayers| 41 | 
+ | cuhighlight| 36 |
