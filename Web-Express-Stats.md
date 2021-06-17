@@ -17,7 +17,56 @@
 | section page | 29 | 
 | issue | 22  | 
 
+# Bundles
+
+ | Bundle  | Number |
+ | --- | ---: |
+ | advanced_content_bundle | 856 |
+ | advanced_layout_bundle | 790 |
+ | people_bundle | 785 |
+ | advanced_design_bundle | 761 |
+ | seo_bundle | 353 |
+ | news_bundle | 685 |
+ | photo_gallery_bundle | 534 |
+ | forms_bundle | 466 |
+ | social_media_bundle | 562 |
+
+# Blocks
+
+ | Block Type  | Number |
+ | --- | --- |
+ | Article Blocks | TBD |
+ | Block Rows | TBD |
+ | Block Section | TBD |
+ | Block Wrapper | TBD |
+ | Block Title Display Test | TBD |
+ | Block Tests | TBD |
+ | Collection Grids | TBD |
+ | Content Grids | TBD |
+ | Block Wrapper: Placing Blocks as Beans | TBD |
+ | Content List Block | TBD |
+ | Content Sequence aka Timeline | TBD |
+ | Expandables | TBD |
+ | RSS Feeds | TBD |
+ | Forms | TBD |
+ | Hero Units | TBD |
+ | Hours | TBD |
+ | Localist Blocks | TBD |
+ | Issue / Publication Blocks | TBD |
+ | People List Blocks | TBD |
+ | Quick Tabs | TBD |
+ | Sliders | TBD |
+ | Social Media | TBD |
+ | Text Blocks | TBD |
+ | Unused Blocks | TBD |
+ | Video Reveal | TBD |
+ | Campus News Block | TBD |
+ | Newsletter Blocks | TBD |
+ | Faculty Publication Blocks | TBD |
+ | JavaScript Includes | TBD |
+
 # Themes
+
  | Theme  | Number |
  | --- | --- |
  | cuspirit| 529 | 
