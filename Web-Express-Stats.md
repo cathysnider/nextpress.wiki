@@ -1,12 +1,12 @@
 | Node Type  | Number |
-| --- | --- |
-| article | 68020 | 
-| file | 45929 | 
-| page | 40527 | 
-| person | 28787 | 
-| article list page | 11799 | 
-| webform | 2689 | 
-| photo gallery | 1023 | 
+| --- | ---: |
+| article | 68,020 | 
+| file | 45,929 | 
+| page | 40,527 | 
+| person | 28,787 | 
+| article list page | 11,799 | 
+| webform | 2,689 | 
+| photo gallery | 1,023 | 
 | faqs | 686 | 
 | people list page | 536 | 
 | content list page | 252 | 
