@@ -2,13 +2,13 @@ Context allows you to manage contextual conditions and reactions for different p
 
 In Web Express, our clients use Context to accomplish a wide variety of tasks. It is a very powerful module and we'll need to duplicate this functionality somehow in NextPress. 
 
-Place a block in all the nodes in a specified section of a site
-Place a webform block
-Disable regions 
-Apply a background image to the entire website
-Place the DoubleClick, Facebook and Twitter Embeds
-Place the JavaScript Includes -- AdmitHub, LiveChat, Slate Form and StatusPage 
-Place a Page Title image
+* Place a block in all the nodes in a specified section of a site
+* Place a webform block
+* Disable regions 
+* Apply a background image to the entire website
+* Place the DoubleClick, Facebook and Twitter Embeds
+* Place the JavaScript Includes -- AdmitHub, LiveChat, Slate Form and StatusPage 
+* Place a Page Title image
 
 
 
