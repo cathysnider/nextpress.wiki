@@ -1,4 +1,4 @@
-Jump to Stats for [Nodes](#Nodes) - [Bundles](#Bundles) - [Blocks](#Blocks) - [Themes](#Themes) <br />
+Jump to Stats for [Nodes](#Nodes) - [Bundles](#Bundles) - [Themes](#Themes) - [Blocks](#Blocks)<br />
 All stats obtained from [Atlas Admin](https://osr-prod-util01.int.colorado.edu/atlas/admin/)
 
 # Nodes
@@ -34,6 +34,22 @@ All stats obtained from [Atlas Admin](https://osr-prod-util01.int.colorado.edu/a
  | forms bundle | 466 |
  | social media bundle | 562 |
 
+# Themes
+
+ | Theme  | Number |
+ | --- | --- |
+ | cuspirit| 529 | 
+ | cumodern| 249 | 
+ | cuminimal| 129 | 
+ | cuivory| 82 | 
+ | cuswatch| 68 | 
+ | cushadow| 59 | 
+ | cusimple| 57 | 
+ | curise| 54 | 
+ | cutradition| 41 | 
+ | culayers| 41 | 
+ | cuhighlight| 36 |
+
 # Blocks
 
  | Block Type  | Number |
@@ -67,19 +83,3 @@ All stats obtained from [Atlas Admin](https://osr-prod-util01.int.colorado.edu/a
  | Newsletter Blocks | TBD |
  | Faculty Publication Blocks | TBD |
  | JavaScript Includes | TBD |
-
-# Themes
-
- | Theme  | Number |
- | --- | --- |
- | cuspirit| 529 | 
- | cumodern| 249 | 
- | cuminimal| 129 | 
- | cuivory| 82 | 
- | cuswatch| 68 | 
- | cushadow| 59 | 
- | cusimple| 57 | 
- | curise| 54 | 
- | cutradition| 41 | 
- | culayers| 41 | 
- | cuhighlight| 36 |
