@@ -1,3 +1,5 @@
+# Nodes
+
 | Node Type  | Number |
 | --- | ---: |
 | article | 68,020 | 
@@ -15,6 +17,7 @@
 | section page | 29 | 
 | issue | 22  | 
 
+# Themes
  | Theme  | Number |
  | --- | --- |
  | cuspirit| 529 | 
