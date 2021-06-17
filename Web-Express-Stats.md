@@ -24,15 +24,15 @@ All stats obtained from [Atlas Admin](https://osr-prod-util01.int.colorado.edu/a
 
  | Bundle  | Number |
  | --- | ---: |
- | advanced_content_bundle | 856 |
- | advanced_layout_bundle | 790 |
- | people_bundle | 785 |
- | advanced_design_bundle | 761 |
- | seo_bundle | 353 |
- | news_bundle | 685 |
- | photo_gallery_bundle | 534 |
- | forms_bundle | 466 |
- | social_media_bundle | 562 |
+ | advanced content bundle | 856 |
+ | advanced layout bundle | 790 |
+ | people bundle | 785 |
+ | advanced design bundle | 761 |
+ | seo bundle | 353 |
+ | news bundle | 685 |
+ | photo gallery bundle | 534 |
+ | forms bundle | 466 |
+ | social media bundle | 562 |
 
 # Blocks
 
