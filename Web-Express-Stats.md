@@ -1,4 +1,4 @@
-See Stats for [Nodes](#Nodes) - [Bundles](#Bundles) - [Blocks](#Blocks) - [Themes](#Themes) <br />
+Jump to Stats for [Nodes](#Nodes) - [Bundles](#Bundles) - [Blocks](#Blocks) - [Themes](#Themes) <br />
 Scraped from [Atlas Admin](https://osr-prod-util01.int.colorado.edu/atlas/admin/)
 
 # Nodes
